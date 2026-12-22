@@ -1,0 +1,1 @@
+# Knowledge notes\n\nDeviation evidence: batch history package, root-cause evidence needs, work vs waiting vs repeat. Fictional NorthHarvest Biologics examples only.\n
